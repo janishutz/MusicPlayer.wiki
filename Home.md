@@ -1,3 +1,5 @@
-Welcome to the MusicPlayerV2 wiki!
+Welcome to the MusicPlayer wiki!
 
-Here you can learn how to set it up to run it on your own device!
+We recommend reading the [Getting Started Guide](../Getting-Started).
+
+If you want to learn how to install and configure MusicPlayer, read the [Installation Guide](../Installation)
