@@ -14,10 +14,39 @@ or see the [Configuration Guide](./Configuration)
 
 
 # Installation
-Instructions coming soon
+There will (probably) eventually be a script that takes care of all of this.
+
+For all the below, you need the `config.yml` file. Otherwise, MusicPlayer will *not* start.
 
 ## Docker
+Download the `docker-compose.yml` and the `config.yml` files from the releases.
+Create a `.env` file with the following contents, if you wish to enable OpenID Connect:
+```env
+OIDC_ISSUER=<url>
+OIDC_CLIENT_ID=<id>
+OIDC_CLIENT_SECRET=<secret>
+```
+If you further want to use the store SDK, then also add
+```env
+STORE_SERVICE_ID=<id>
+STORE_SERVICE_SECRET=<secret>
+```
+to the `.env` file.
 
-## Hybrid (Backend in Go, Frontend in native webserver)
+After modifying the `config.yml` file as per [the guide](./Configuration), start it using `docker compose up`
+
+
+## Hybrid (Backend in Docker, Frontend in native webserver)
+Download the `compose.yml` and the `config.yml` files from the releases.
+Create a `.env` file as above.
+
+Then, download `frontend.tar.gz` or `frontend.zip` file from the releases, or clone the repo and run `npm i && ./build.sh` in the `web` directory.
+Then, copy the contents of the dist (or the unzipped `frontend` archive) to the webserver and configure it.
+A working `nginx` config can be found in the `web/nginx` directory
+
+After modifying the `config.yml` file as per [the guide](./Configuration), start the backend using `docker compose up`
 
 ## Local
+Download the `config.yml` file and the `musicplayer` executable from the releases.
+
+After modifying the `config.yml` file as per [the guide](./Configuration), start the backend using `./musicplayer` and set up the frontend as in the section above.
