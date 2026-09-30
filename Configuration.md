@@ -18,3 +18,11 @@ STORE_SERVICE_ID=<id>
 STORE_SERVICE_SECRET=<secret>
 ```
 to the `.env` file.
+
+
+# Frontend
+The frontend by default (i.e. in all pre-built versions) expects the backend to be at `api.<frontend hostname>`.
+If you want to use a different layout, you can do that by bundling it yourself using the `build.sh` script found in the `web` directory in the repository.
+
+The following environment variables are respected during build: 
+- `VITE_BACKEND_URL=<url to backend>` (if unset (or `""`), will default to `api.<frontend hostname>`)

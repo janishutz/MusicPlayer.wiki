@@ -18,6 +18,8 @@ There will (probably) eventually be a script that takes care of all of this.
 
 For all the below, you need the `config.yml` file. Otherwise, MusicPlayer will *not* start.
 
+If you need a different backend URL than `api.<frontend URL>`, you need to bundle the frontend yourself, see [here](./Configuration#frontend)
+
 ## Docker
 Download the `docker-compose.yml` and the `config.yml` files from the releases.
 Create a `.env` file with the following contents, if you wish to enable OpenID Connect:
